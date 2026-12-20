@@ -1,0 +1,6 @@
+{
+  "name": "Silicon Empire",
+  "description": "Mobile-first semiconductor company tycoon game with an interactive SVG CPU die designer, R&D tech tree, and AI rival corporations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
